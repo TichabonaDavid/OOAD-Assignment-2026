@@ -19,7 +19,7 @@ public class Main extends Application {
 
         FXMLLoader loader = new FXMLLoader(getClass().getResource("/com/bank/view/login.fxml"));
         Parent root = loader.load();
-        primaryStage.setTitle("SKRILL Bank");
+        primaryStage.setTitle("SKRILL BANK");
         primaryStage.setScene(new Scene(root, 560, 540));
         primaryStage.show();
     }
